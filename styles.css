@@ -346,7 +346,7 @@ button {
     position: relative;
     z-index: 2;
 
-    opacity: 0.65;
+    opacity: 0.15;
     filter: none;
     transform-origin: center;
 }
