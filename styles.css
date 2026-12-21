@@ -73,6 +73,36 @@ button {
     z-index: -2;
     pointer-events: none;
 }
+/* =================================
+   ISOMETRIC ENGINE BLUEPRINT
+================================= */
+
+.engine-blueprint {
+    position: fixed;
+
+    width: min(780px, 75vw);
+    height: auto;
+
+    top: 50%;
+    right: 2%;
+
+    transform: translateY(-50%);
+
+    opacity: 0.12;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Mobile adjustment */
+@media (max-width: 760px) {
+
+    .engine-blueprint {
+        width: 95vw;
+        right: -15%;
+        opacity: 0.07;
+    }
+}
 
 
 /* ==============================
