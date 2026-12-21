@@ -1093,7 +1093,16 @@ button {
         opacity: 1;
         transform: none;
     }
+     /* TIMES NEW ROMAN - PORTFOLIO FONT */
+
+.logo,
+.hero-content h1,
+.hero-content h2,
+.eyebrow {
+    font-family: "Times New Roman", Times, serif !important;
+}
    * {
     font-family: "Times New Roman", Times, serif !important;
 }
+ 
 }
