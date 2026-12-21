@@ -1093,4 +1093,7 @@ button {
         opacity: 1;
         transform: none;
     }
+   * {
+    font-family: "Times New Roman", Times, serif !important;
+}
 }
