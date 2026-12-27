@@ -1234,4 +1234,256 @@ button {
     position: relative;
     z-index: 1;
 }
+
+
+
+/* =========================================
+   PROJECT TABLE / EXPANDABLE CARDS
+========================================= */
+
+.project-table-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+    align-items: start;
+}
+
+/* Main project card */
+
+.project-table {
+    background: rgba(11, 17, 28, 0.94);
+    border: 1px solid rgba(85, 189, 255, 0.20);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+
+.project-table:hover {
+    border-color: #168cff;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 28px rgba(22, 140, 255, 0.12);
+}
+
+/* Clickable project heading */
+
+.project-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 24px;
+    cursor: pointer;
+    list-style: none;
+    min-height: 135px;
+}
+
+/* Remove default browser arrow */
+
+.project-summary::-webkit-details-marker {
+    display: none;
+}
+
+.project-summary::marker {
+    content: "";
+}
+
+/* Project title */
+
+.project-heading {
+    flex: 1;
+    min-width: 0;
+}
+
+.project-category {
+    display: inline-block;
+    color: #55bdff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.project-heading h3 {
+    color: #ffffff;
+    font-size: 17px;
+    line-height: 1.5;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Duration and expand icon */
+
+.project-duration {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #9caec2;
+    font-size: 11px;
+    white-space: nowrap;
+    text-align: right;
+}
+
+.expand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    flex-shrink: 0;
+    border: 1px solid rgba(85, 189, 255, 0.4);
+    border-radius: 50%;
+    color: #55bdff;
+    font-size: 20px;
+    transition: transform 0.3s ease,
+                background 0.3s ease;
+}
+
+/* Expanded state */
+
+.project-table[open] {
+    border-color: #168cff;
+}
+
+.project-table[open] .expand-icon {
+    transform: rotate(45deg);
+    background: rgba(22, 140, 255, 0.12);
+}
+
+/* Project description */
+
+.project-description {
+    padding: 0 24px 20px;
+    border-top: 1px solid rgba(85, 189, 255, 0.15);
+    animation: projectReveal 0.35s ease;
+}
+
+.project-description p {
+    color: #b6c4d5;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 17px;
+    margin-bottom: 0;
+}
+
+.project-description strong {
+    color: #ffffff;
+}
+
+/* Technical skills at bottom */
+
+.project-skills {
+    padding: 18px 24px 22px;
+    background: rgba(22, 140, 255, 0.045);
+    border-top: 1px solid rgba(85, 189, 255, 0.12);
+}
+
+.project-skills > span {
+    display: block;
+    color: #55bdff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 13px;
+}
+
+/* Skill tags */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags span {
+    display: inline-block;
+    padding: 7px 11px;
+    background: rgba(22, 140, 255, 0.09);
+    border: 1px solid rgba(85, 189, 255, 0.18);
+    border-radius: 5px;
+    color: #c6ddf2;
+    font-size: 11px;
+    line-height: 1.4;
+    transition: background 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.project-tags span:hover {
+    background: rgba(22, 140, 255, 0.18);
+    border-color: #168cff;
+}
+
+/* Expand animation */
+
+@keyframes projectReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .project-table-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .project-summary {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .project-duration {
+        width: 100%;
+        justify-content: space-between;
+        text-align: left;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .project-table-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .project-summary {
+        padding: 20px;
+    }
+
+    .project-heading h3 {
+        font-size: 16px;
+    }
+
+    .project-description {
+        padding: 0 20px 18px;
+    }
+
+    .project-description p {
+        font-size: 12px;
+    }
+
+    .project-skills {
+        padding: 16px 20px 20px;
+    }
+
 }
