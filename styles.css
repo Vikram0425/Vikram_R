@@ -1489,3 +1489,58 @@ button {
     }
 
 }
+
+
+
+/* =========================================
+   EXPERIENCE TABLE CUSTOM STYLING
+========================================= */
+
+.experience-company {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-top: 8px;
+}
+
+/* Better spacing for experience cards */
+
+.experience-table .project-summary {
+    min-height: 145px;
+}
+
+/* Expanded responsibility list */
+
+.experience-table .project-description ul {
+    list-style: disc;
+    padding-left: 22px;
+    margin-top: 15px;
+}
+
+.experience-table .project-description li {
+    color: #b6c4d5;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 7px;
+}
+
+/* Mobile adjustment */
+
+@media (max-width: 600px) {
+
+    .experience-table .project-summary {
+        min-height: auto;
+    }
+
+    .experience-table .project-duration {
+        white-space: normal;
+    }
+}
+.experience-company {
+    color: var(--blue-light);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-top: 8px;
+}
