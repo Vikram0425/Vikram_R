@@ -725,9 +725,11 @@ button {
     font-size: 21px;
 }
 
+/* Company name in Experience section */
 .timeline-content h4 {
-    color: var(--muted);
-    font-size: 13px;
+    color: var(--blue-light);
+    font-size: 15px;
+    font-weight: 600;
     margin: 5px 0 18px;
 }
 
