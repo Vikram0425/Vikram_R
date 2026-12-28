@@ -1544,3 +1544,32 @@ button {
     line-height: 1.6;
     margin-top: 8px;
 }
+
+/* EXPERIENCE TABLE - VERTICAL LAPTOP LAYOUT */
+
+.experience-table {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.experience-table .project-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 12px;
+    min-height: 145px;
+    padding: 24px;
+}
+
+.experience-table .project-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.experience-table .project-duration {
+    order: -1;
+    align-self: flex-start;
+}
